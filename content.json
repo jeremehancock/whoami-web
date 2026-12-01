@@ -55,6 +55,7 @@
         "  * Documenting the homelab and shipping the odd dumb project.",
         "",
         "Featured projects: https://jeremehancock.com",
+        "Media projects:    https://tvtime.dev",
         "Other fun stuff:   https://dumbprojects.com"
       ]
     },
@@ -72,6 +73,11 @@
         "  clix.md           Plex media player for the terminal",
         "  leafmd.md         Simple markdown editor for Linux",
         "  random-goat.md    Random goat GIFs",
+        "",
+        "My media projects (Marquee, Glimpse, Cinemetric, and Episodarr)",
+        "all live together, TV-guide style, at:",
+        "",
+        "  >> https://tvtime.dev <<",
         "",
         "Want more? The other fun stuff (AI experiments, games, and",
         "gloriously dumb little apps) lives at:",
@@ -127,6 +133,13 @@
         "",
         "  tags:  Fun, GIFs, Goats",
         "  link:  https://randomgoat.com"
+      ],
+      "tvtime.md": [
+        "# tvtime.dev",
+        "",
+        "One place for all my media projects, set up like an old TV\nchannel guide: Marquee, Glimpse, Cinemetric, and Episodarr\neach get their own channel. Pick one and tune in.",
+        "",
+        "  link:  https://tvtime.dev"
       ],
       "dumbprojects.md": [
         "# Dumb Projects",
@@ -209,6 +222,7 @@
         "     /'\\_   _/`\\",
         "     \\___)=(___/     cowsay · neofetch · theme amber",
         "                     and poke around https://jeremehancock.com",
+        "                     and https://tvtime.dev",
         "                     and https://dumbprojects.com",
         "",
         "  Curiosity is the whole job. Keep poking."
